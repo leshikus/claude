@@ -31,7 +31,7 @@ Follow `.github/PULL_REQUEST_TEMPLATE.md` exactly: the body is a short descripti
 
 Keep PR descriptions concise. The description prose (everything before the Changelog category, i.e. excluding the template's Changelog category/entry boilerplate) must be no more than 200 words, and for small PRs no more than 100 words. Trim motivation and background to the essentials rather than writing multi-paragraph explanations.
 
-A PR body is short and reads like a list of architectural findings: one sentence on the problem, then a numbered list, one item per technical matter — a bold name, then what the change does there and what breaks without it. No narrative, no walk-through of the diff.
+A PR body is short and reads like a list of architectural findings: one sentence on the problem, then a numbered list, one item per technical matter — a bold name, then one sentence that says how the system works there. No "what breaks without it" clause, no narrative, no walk-through of the diff.
 
 When creating a PR, open it as a **Draft** — this prevents accidental merges.
 
