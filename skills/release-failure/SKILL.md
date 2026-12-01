@@ -59,9 +59,10 @@ Keep `comment.md`; step 4 appends to it. Write in the style of `technical-langua
 - **Tag not pushed** (failure before `Push Git Tag for the Release`): nothing is published and the line is not blocked. Dispatch with `ref=<sha>` and no skips, or leave it to the next scheduled `AutoReleases`.
 
 ```bash
-gh workflow run create_release.yml --repo ClickHouse/ClickHouse --ref master -f ref=<tag> -f skip-repo=true
-gh run list --repo ClickHouse/ClickHouse --workflow create_release.yml --limit 1 --json url --jq '.[0].url'
+GH_TOKEN=$(gh auth token --user leshikus) ~/.claude/skills/release-failure/scripts/recover.sh <tag> skip-repo [skip-docker]
 ```
+
+The script dispatches the run and prints its URL.
 
 Report the run URL. Wait in the background, not by polling:
 
