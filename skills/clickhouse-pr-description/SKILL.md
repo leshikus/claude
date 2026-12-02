@@ -29,7 +29,7 @@ Read `.github/PULL_REQUEST_TEMPLATE.md` for the exact template structure.
 
 ### Theses, not prose
 
-Write the free-form part as short theses. First one sentence for the problem. Then a numbered list, one item per technical matter: a bold name, then one sentence that says how the system works at that point. Do not add what breaks without the item, a walk-through of the diff, or a table of measurements. The commit messages hold the reasons. Keep to 200 words, or 100 for a small PR. The rest of this section lists what may go into a longer description, and a PR needs it only when the user asks.
+Write the free-form part as short theses. First one sentence for the problem. Then a numbered list, one item per technical matter: one plain sentence that says how the system works at that point, with the component as its subject. Put no bold label before it (not "**Golden image**: `darwin_tart.ensure_golden` builds…"). Do not add what breaks without the item, a walk-through of the diff, or a table of measurements. The commit messages hold the reasons. Keep to 200 words, or 100 for a small PR. The rest of this section lists what may go into a longer description, and a PR needs it only when the user asks.
 
 A good PR description has two parts:
 

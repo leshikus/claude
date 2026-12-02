@@ -10,7 +10,7 @@ For a design, the heading states the claim and when it holds: "Critical files ar
 
 ## An architecture section is an enumerated list
 
-An architecture or design section is a numbered list of the most important technical matters, one per item: a bold name, then what it is and what breaks without it. Not a narrative, and not a step-by-step procedure; the order of steps goes in a diagram. Name an unsolved matter as an item too, and point it at an open question instead of leaving it out.
+An architecture or design section is a numbered list of the most important technical matters, one per item: a plain sentence on what it is, with the matter as its subject, then what breaks without it. Put no bold label before the sentence. Not a narrative, and not a step-by-step procedure; the order of steps goes in a diagram. Name an unsolved matter as an item too, and point it at an open question instead of leaving it out.
 
 ## Absolute words are claims
 
