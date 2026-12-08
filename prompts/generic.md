@@ -96,3 +96,7 @@ Before writing any test, ask first whether the check can be an assert added wher
 ## Moving code
 
 When a refactoring moves methods, choose the destination for each method separately. Put the method in the module whose subject it is, not in the file that the caller already imports: a generic git query goes to the git helper, not to the script that uses it. A framework module (for ClickHouse, `ci/praktika/`) gets only code that does not name the project or its processes, such as sync, backport or release.
+
+## Merging
+
+Do not merge a change until its new code has run at least once. A test that runs the code, a dry-run of the workflow, or a follow-up pull request that uses it are all enough. Green CI alone is not: CI often skips the changed path, for example a release script. Before you say that a pull request is ready to merge, name the run that executed the new code and give its URL. Where no such run exists, propose one.
