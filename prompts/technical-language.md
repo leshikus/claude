@@ -2,6 +2,12 @@
 
 How to write RFCs, design docs, issues, pull request descriptions, commit messages, review comments and chat replies.
 
+## Write for the reader
+
+Every sentence helps the reader understand or decide something. Delete any sentence that protects the writer: one that shows diligence, limits blame, or answers an objection nobody raised ("no attack was run against live infrastructure", "the findings come from a reading of the repository"). Open with the subject in one line. Put a limit beside the finding it changes, as a condition the reader can check, not as a general caveat.
+
+A finding that does not support the subject of the opening makes the text harder to read, however interesting it is. Move it to its own issue or text, and leave at most a `Related:` link.
+
 ## A heading matches its content
 
 A heading answers the question the reader brings, and everything under it supports that answer. Move what does not to a section of its own, or change the heading.
@@ -44,7 +50,7 @@ The opening has to read as true of any system with that defect. "An inner deadli
 
 ## Disclaimers go in the first two sentences
 
-Every caveat about the text itself — durations are estimates, counts are provisional, a section is a draft, a measurement is unverified — goes in the first two sentences of the document, stated once and covering everything it applies to. Two sentences is the budget, not a slot to fill: where the caveats do not fit, cut the weakest instead of writing a third sentence. Never repeat one beside the individual figure later: a caveat attached to one number casts doubt on every number that lacks one. Where the uncertainty is real and specific, name what the number depends on instead of announcing that it is uncertain.
+A disclaimer is never the opening line; see Write for the reader. Every caveat about the text itself — durations are estimates, counts are provisional, a section is a draft, a measurement is unverified — goes in the first two sentences of the document, stated once and covering everything it applies to. Two sentences is the budget, not a slot to fill: where the caveats do not fit, cut the weakest instead of writing a third sentence. Never repeat one beside the individual figure later: a caveat attached to one number casts doubt on every number that lacks one. Where the uncertainty is real and specific, name what the number depends on instead of announcing that it is uncertain.
 
 Drop sentences that tell the reader how to read: "read this split carefully", "a fair question is …", "two properties worth stating, because they are the point", "that is the whole of the claim". State the fact and let it stand.
 
