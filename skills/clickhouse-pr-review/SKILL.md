@@ -128,7 +128,7 @@ file/module that anchors the concern.>
 <Open with the two restatements the generic rules require — the problem the change
 solves in 30 words or fewer, then how dangerous the fix is in 30 words or fewer —
 then the bullet list of concrete observations *in priority order*:
-1. Architectural / approach-level questions first (if not fully covered above).
+1. Architectural / approach-level findings first (if not fully covered above).
 2. Correctness / safety / concurrency bugs.
 3. Test quality (right level? regression covers the actual property?).
 4. Performance / allocation / hot-path concerns.
@@ -136,7 +136,7 @@ then the bullet list of concrete observations *in priority order*:
 
 Each bullet should be postable as-is:
 - File-and-line reference where possible: `src/Foo/Bar.cpp:123`
-- Phrase as a question or a clear ask, not a vague concern.
+- State what is wrong, as a plain statement. The open-question form belongs only to the self-check of Step 2 ("is this finding true?"); never post it as a question.
 - Keep the tone collaborative.
 - Be ruthlessly short. A posted comment states one point and stops — ideally
   one to three sentences of plain prose, no headers or bold, no restating the
