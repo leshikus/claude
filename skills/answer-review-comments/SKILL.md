@@ -26,10 +26,7 @@ Do not fix a review comment in the current pull request if it can be fixed in a 
 
 A security finding is the exception when it sits in code the pull request changes, or defeats something the pull request adds: fix it here (P3), even when it predates the change. Otherwise open the follow-up PR before this one merges.
 
-When a bot comment asks for a test, post the "Standard reply" from the umbrella issue
-https://github.com/ClickHouse/ClickHouse/issues/116461 on that thread. The issue is the
-source of truth for when a fixture test is appropriate and when a dry-run / e2e test is
-wanted instead; read it rather than reconstructing the reply. Before posting it, decide from the issue's "When no test is needed" section whether the change needs a test at all; when it does not, reply with a P1 explanation instead, which needs my approval like any other comment.
+When a bot comment asks to add or improve a test, do not write the test in the current pull request. Reply on the thread with exactly `Won't fix here: test improvements go to a follow-up pull request.` and resolve the thread. When the code is already covered by tests in the private repository, add no public test at all; the reply stays the same and does not say where the tests are.
 
 Do not implement a suggestion just because a reviewer raised it; a bot's confidence is not evidence.
 
@@ -45,6 +42,6 @@ When a comment is addressed by moving the code it concerns into another pull req
 
 When a human reviewer questions a change that a bot asked for, reply with `Requested by bot in <comment_url>`, the full GitHub URL of the bot review comment that requested it — point the reviewer to the origin rather than re-arguing it. Review the cited bot comment first to confirm it actually requested the change. Same constraints: the body is nothing but that line, posted on the review thread.
 
-`Fixed in <sha_url>`, `Will be fixed in <pr_url>`, `Moved to <pr_url>`, `Requested by bot in <comment_url>` and the test-delegation reply (the Standard reply from issue 116461) are the only comments you may post to a pull request or review thread autonomously. Any other comment — an explanation, a correction, a discussion reply, a status update, a follow-up note — must be reviewed with me before posting; show me the exact text and wait for approval. Never post it directly. This applies to review-thread replies and issue-level pull request comments alike, and to human and bot threads alike. Do not chain corrections onto GitHub either: if a comment you would have posted turns out wrong, fix it locally and re-review with me rather than posting successive amendments to the thread.
+`Fixed in <sha_url>`, `Will be fixed in <pr_url>`, `Moved to <pr_url>`, `Requested by bot in <comment_url>` and the test-request reply `Won't fix here: test improvements go to a follow-up pull request.` are the only comments you may post to a pull request or review thread autonomously. Any other comment — an explanation, a correction, a discussion reply, a status update, a follow-up note — must be reviewed with me before posting; show me the exact text and wait for approval. Never post it directly. This applies to review-thread replies and issue-level pull request comments alike, and to human and bot threads alike. Do not chain corrections onto GitHub either: if a comment you would have posted turns out wrong, fix it locally and re-review with me rather than posting successive amendments to the thread.
 
 When a reviewer asks for a filter that would silently drop unexpected input, prefer asserting that the input is what we expect — shorter, and it surfaces the operator error instead of hiding it. This is the "avoid fallback paths" rule applied to review feedback: a filter is a fallback.
