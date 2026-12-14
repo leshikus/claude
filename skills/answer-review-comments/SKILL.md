@@ -24,7 +24,7 @@ When responding to a review comment (from a human or a bot), first triage it int
 
 Do not fix a review comment in the current pull request if it can be fixed in a separate one. P2 is the default whenever the fix can stand on its own, and the clearest sign of that is a problem that existed before this pull request — a pre-existing bug, a stale runbook, a fail-open path in code the change merely touches. Such a fix does not belong here no matter how small it is: a one-line fix that is unrelated to the change still widens the diff, re-runs CI, and dismisses existing approvals. Reserve P3 for what the pull request itself introduced, or made reachable or consequential.
 
-A security finding is the exception: fix it in the current pull request (P3), even when it predates the change. A follow-up PR leaves a merge with a known hole.
+A security finding is the exception when it sits in code the pull request changes, or defeats something the pull request adds: fix it here (P3), even when it predates the change. Otherwise open the follow-up PR before this one merges.
 
 When a bot comment asks for a test, post the "Standard reply" from the umbrella issue
 https://github.com/ClickHouse/ClickHouse/issues/116461 on that thread. The issue is the
