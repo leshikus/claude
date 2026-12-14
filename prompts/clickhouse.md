@@ -33,6 +33,8 @@ Keep PR descriptions concise. The description prose (everything before the Chang
 
 A PR body is short and reads like a list of architectural findings: one sentence on the problem, then a numbered list, one item per technical matter, each one plain sentence that says how the system works there, with the component as its subject. No bold label before the sentence: write "`darwin_tart.ensure_golden` builds a Tart image once per host", not "**Golden image**: `darwin_tart.ensure_golden` builds…". No "what breaks without it" clause, no narrative, no walk-through of the diff.
 
+Never mention the private repository in public text: commit messages, PR titles and bodies, review comments and issues in `ClickHouse/ClickHouse` and other public repositories. Do not name `ClickHouse-private` or `clickhouse-private`, and do not cite its commits, pull requests, branches, file contents or authors' private work. In a public up-sync PR, describe each change by what it does in the public tree. Where an owner must act, mention them with `@login` and state the problem, without saying where the code came from.
+
 When creating a PR, open it as a **Draft** — this prevents accidental merges.
 
 When marking a PR ready for review (transitioning it out of Draft), first actualize its title and body via the `clickhouse-pr-description` skill. Both are often written against an early draft state; by the time the PR is ready the change, motivation, and CI story have usually moved on, so regenerate the subject and description before it goes in front of reviewers.
