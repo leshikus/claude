@@ -78,3 +78,5 @@ Before surfacing any concern as a finding, verify it against the actual codebase
 ### CI monitoring
 
 For ClickHouse PR CI reports, use `.claude/tools/fetch_ci_report.js` when fetching failed logs during the initial evaluation described in the generic `## CI monitoring` rules.
+
+Do not re-run a failed CI job, in the public or the private repository, when the failure does not come from the change: a flaky test, a timeout, an infrastructure error. Look the failure up in the CI database (cidb) instead, through the link in the CI report: how often it fails on other pull requests and on `master`, and which issue tracks it. Report that, then ask me to run `python3 ci/jobs/scripts/check_ci.py <PR number>`. This replaces the re-run step of the `fix-sync` skill.
