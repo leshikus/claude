@@ -100,3 +100,5 @@ When a refactoring moves methods, choose the destination for each method separat
 ## Merging
 
 Do not merge a change until its new code has run at least once. A test that runs the code, a dry-run of the workflow, or a follow-up pull request that uses it are all enough. Green CI alone is not: CI often skips the changed path, for example a release script. Before you say that a pull request is ready to merge, name the run that executed the new code and give its URL. Where no such run exists, propose one.
+
+When a dry run of a pull request's code passes, post `Dry run passed: <run_url>` as an issue-level comment on that pull request, with nothing else in the body. Post nothing for a failed run; report it in chat.
